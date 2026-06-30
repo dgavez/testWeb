@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1.0, user-scalable=0, shrink-to-fit=no" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Test transizione</title>
+  </head>
+
+  <div id="div_pag1" class="pagina visibile">
+    <h1>Pagina 1</h1>
+    <button id="btn_apriP2" onclick="apri(p2)">Vai a Pagina 2</button>
+  </div>
+
+  <div id="div_pag2" class="pagina nascosta">
+    <h1>Pagina 2</h1>
+    <button id="btn_apriP3" onclick="apri(p3)">Vai a Pagina 3</button>
+    <button id="btn_chiudiP2" onclick="chiudi(p2)">Indietro</button>
+  </div>
+
+  <div id="div_pag3" class="pagina nascosta">
+    <h1>Pagina 3</h1>
+    <button id="btn_apriP4" onclick="apri(p4)">Vai a Pagina 4</button>
+    <button id="btn_chiudiP3" onclick="chiudi(p3)">Indietro</button>
+  </div>
+
+  <div id="div_pag4" class="pagina nascosta">
+    <h1>Pagina 4</h1>
+    <button id="btn_chiudiP4" onclick="chiudi(p4)">Indietro</button>
+  </div>
+
+  <body>
+    <script src="js/script.js"></script>
+  </body>
+</html>
